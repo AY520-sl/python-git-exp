@@ -11,4 +11,4 @@ if __name__ == "__main__":
 	res_add=add(num1,num2)
 	print(f"Result:{num1}+{num2}={res_add}")
 	sub_res=sub(num1,num2)
-	print(f"Subtraction Result:{num1}-{sub_res}
+	print(f"Subtraction Result:{num1}-{sub_res}")
